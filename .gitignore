@@ -1,0 +1,19 @@
+# Eclipse
+.settings/
+.project
+.classpath
+
+# Build folders
+build/
+bin/
+target/
+
+# Java
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
